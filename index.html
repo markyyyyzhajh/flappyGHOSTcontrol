@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+    <meta name="theme-color" content="#0b1230" />
+    <meta name="description" content="Flappy Ghost — float a little ghost through five magical worlds." />
+    <link rel="icon" type="image/png" href="./ghost.png" />
+    <title>Flappy Ghost</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body><main>
+<section class="game-shell" aria-label="Flappy Ghost game">
+<canvas id="game" tabindex="0" width="420" height="650" aria-label="Game area. Tap, click, or press space to float."></canvas>
+<div class="hud"><div class="hud-left"><div class="score" id="score">0</div><div class="pill active-pill" id="powerStatus"></div></div>
+<div class="center"><div id="theme" class="pill">🎄 Christmas</div><div class="dots" id="dots" aria-hidden="true"></div></div>
+<button id="mute" class="mute" aria-label="Mute sound" title="Mute sound">🔊</button></div>
+<div class="overlay" id="start"><img class="hero big ghost-img" alt=""><div class="eyebrow">A little ghost · a big adventure</div><h1>Flappy<br>Ghost</h1><p>Float through five magical worlds — and dress up for each one.</p><div class="outfits" aria-hidden="true"></div><button class="primary" id="play">Let’s fly!</button><p class="small">Tap, click, or press Space to float</p></div>
+<div class="overlay" id="choose" hidden><div class="eyebrow">World cleared! ✨</div><h2>Pick a power-up</h2><p id="nextWorld">Next stop: a new world.</p><div class="choice-list">
+<button class="choice" data-power="shield"><span class="ic" style="background:#dff4ff">🛡️</span><span><b>Shield</b><span>Survive one bump</span></span></button>
+<button class="choice" data-power="slow"><span class="ic" style="background:#ece3ff">⏳</span><span><b>Slow time</b><span>Everything slows for 8 seconds</span></span></button>
+<button class="choice" data-power="bonus"><span class="ic" style="background:#fff3c9">⭐</span><span><b>Double points</b><span>2× points for the next 5 passes</span></span></button></div></div>
+<div class="overlay" id="over" hidden><img class="hero" id="overGhost" alt=""><div class="badge" id="newBest">New best!</div><h2>Boo-hoo!</h2><div class="stats"><div class="stat"><b id="fScore">0</b><span>Score</span></div><div class="stat"><b id="fBest">0</b><span>Best</span></div><div class="stat"><b id="fWorld">🎄</b><span>World</span></div></div><p id="result" class="small"></p><button class="primary" id="restart">Fly again!</button></div>
+<div class="sr" id="announce" aria-live="polite"></div>
+</section>
+<aside class="side"><div class="tag">Your little adventure</div><h2>Five worlds.<br>One little ghost.</h2><p>Glide past candy canes, haunted towers, coral reefs, sweets, and tall trees. Every ten passes, you’ll enter a new world, get a new outfit, and choose a power-up.</p><div class="outfits" aria-hidden="true"></div><p class="tip"><span class="key">Space</span> &nbsp;or click / tap to float</p><p class="small">Works on desktop &amp; mobile · Sound can be muted</p></aside>
+</main>
+<script src="./game.js"></script>
+  </body>
+</html>
